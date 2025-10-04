@@ -1,75 +1,124 @@
-# Nuxt Minimal Starter
+# Curso Completo de Vue.js
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Un curso interactivo completo de Vue.js basado en el tutorial oficial, implementado con Nuxt.js y Bootstrap.
 
-## Setup
+## 🚀 Características
 
-Make sure to install dependencies:
+- **15 lecciones completas** del tutorial oficial de Vue.js
+- **Ejemplos interactivos** en cada lección
+- **Menú desplegable** con Bootstrap para navegación fácil
+- **Diseño responsive** y moderno
+- **Demostraciones en vivo** de cada concepto
 
+## 📚 Lecciones Incluidas
+
+1. **Introducción a Vue.js** - Conceptos básicos y características
+2. **Declaración de Reactividad** - Sistema de reactividad con ref() y reactive()
+3. **Atributos Dinámicos** - v-bind y vinculación de atributos
+4. **Eventos** - Manejo de eventos con v-on
+5. **Formularios** - v-model y formularios interactivos
+6. **Condicionales** - v-if, v-else-if, v-else
+7. **Listas** - v-for y renderizado de listas
+8. **Computed Properties** - Propiedades calculadas
+9. **Watchers** - Observadores de cambios
+10. **Componentes** - Creación y uso de componentes
+11. **Props** - Pasar datos entre componentes
+12. **Emits** - Comunicación de eventos
+13. **Slots** - Contenido dinámico en componentes
+14. **Provide/Inject** - Inyección de dependencias
+15. **Composición API** - Nueva forma de escribir componentes
+
+## 🛠️ Tecnologías Utilizadas
+
+- **Vue.js 3** - Framework JavaScript progresivo
+- **Nuxt.js** - Framework de Vue.js para aplicaciones universales
+- **Bootstrap 5** - Framework CSS para diseño responsive
+- **TypeScript** - Superset de JavaScript con tipado estático
+
+## 📦 Instalación
+
+1. Clona el repositorio:
 ```bash
-# npm
+git clone https://github.com/tu-usuario/vue-tutorial-course.git
+cd vue-tutorial-course
+```
+
+2. Instala las dependencias:
+```bash
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
+3. Inicia el servidor de desarrollo:
 ```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+4. Abre tu navegador en `http://localhost:3000`
 
-Build the application for production:
+## 🚀 Comandos Disponibles
 
 ```bash
-# npm
-npm run build
+# Desarrollo
+npm run dev          # Inicia el servidor de desarrollo
 
-# pnpm
-pnpm build
+# Producción
+npm run build        # Construye la aplicación para producción
+npm run preview      # Previsualiza la build de producción
 
-# yarn
-yarn build
-
-# bun
-bun run build
+# Utilidades
+npm run lint         # Ejecuta ESLint
 ```
 
-Locally preview production build:
+## 📁 Estructura del Proyecto
 
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
+```
+vue-tutorial-course/
+├── app/
+│   └── app.vue              # Componente principal con navbar
+├── pages/
+│   ├── index.vue            # Página de inicio
+│   ├── leccion1.vue         # Lección 1: Introducción
+│   ├── leccion2.vue         # Lección 2: Reactividad
+│   ├── ...                  # Lecciones 3-14
+│   └── leccion15.vue        # Lección 15: Composición API
+├── public/                  # Archivos estáticos
+├── nuxt.config.ts          # Configuración de Nuxt
+└── package.json            # Dependencias del proyecto
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+## 🎯 Objetivos del Curso
+
+- Aprender los conceptos fundamentales de Vue.js
+- Entender el sistema de reactividad
+- Dominar la creación de componentes
+- Practicar con ejemplos interactivos
+- Prepararse para desarrollar aplicaciones reales
+
+## 📖 Recursos Adicionales
+
+- [Documentación oficial de Vue.js](https://vuejs.org/)
+- [Tutorial oficial de Vue.js](https://vuejs.org/tutorial/)
+- [Documentación de Nuxt.js](https://nuxt.com/)
+- [Documentación de Bootstrap](https://getbootstrap.com/)
+
+## 🤝 Contribuciones
+
+Las contribuciones son bienvenidas. Por favor:
+
+1. Fork el proyecto
+2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
+3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
+4. Push a la rama (`git push origin feature/AmazingFeature`)
+5. Abre un Pull Request
+
+## 📄 Licencia
+
+Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más detalles.
+
+## 👨‍💻 Autor
+
+Desarrollado como parte del curso de Ingeniería de Software.
+
+---
+
+**¡Disfruta aprendiendo Vue.js!** 🎉
